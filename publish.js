@@ -42,7 +42,7 @@ var urls=[
 	'bxylpfiui.cc',
 ];                                                                                                                  
 
-var JumpPage="https://ikegisqq.cc";
+var JumpPage="https://mfctbsjz.cc";
 
 var newestUrls = [];
 
