@@ -42,7 +42,7 @@ var urls=[
 	'zjgtpirsv.cc',
 ];                                                                                                                  
 
-var JumpPage="https://qbxxidqpx.cc";
+var JumpPage="https://vsmnufiavrs.cc";
 
 var newestUrls = [];
 
